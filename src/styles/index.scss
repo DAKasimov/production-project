@@ -1,0 +1,11 @@
+@use "./reset.scss";
+@use "./variables/global.scss" as global;
+@use "./themes/normal.scss";
+@use "./themes/dark.scss";
+
+.app {
+  font-family: global.$font-family-main;
+  font-size: global.$font-size-m;
+  line-height: global.$font-line-m;
+  min-height: 100vh;
+}

@@ -1,0 +1,18 @@
+@use "sass:map";
+
+$normal: (
+  colors: (
+    bg: #e8e8ea,
+    primary: #0232c2,
+    secondary: #0449e0,
+  ),
+);
+
+@function normal($keys...) {
+  @return map.get($normal, $keys...);
+}
+
+.app.normal {
+  background-color: normal(colors, bg);
+  color: normal(colors, primary);
+}

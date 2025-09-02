@@ -1,0 +1,18 @@
+@use "sass:map";
+
+$dark: (
+  colors: (
+    bg: #04044d,
+    primary: #049604,
+    secondary: #04ff04,
+  ),
+);
+
+@function dark($keys...) {
+  @return map.get($dark, $keys...);
+}
+
+.app.dark {
+  background-color: dark(colors, bg);
+  color: dark(colors, primary);
+}
